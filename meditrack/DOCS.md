@@ -67,11 +67,12 @@ Zugriff steuern: Einstellungen → Personen → Benutzer. Wer kein HA-Konto hat,
 MediTrack nicht. Alle Benutzer mit Zugriff sehen dieselben Daten.
 
 **Im Dashboard einbetten:** Die HACS-Karte `addon-iframe-card` funktioniert nur für
-Administratoren, weil sie den Admin-Befehl `supervisor/api` verwendet (Fehler 401 bei
-normalen Benutzern). Stattdessen die mitgelieferte Karte `dashboard/meditrack-card.js`
+Administratoren, weil sie den Befehl `supervisor/api` verwendet. Seit Home Assistant
+Ende Oktober 2026 ist dieser Befehl ausschliesslich für Administratoren erlaubt; normale
+Benutzer sehen dann eine leere Karte oder einen Fehler. Stattdessen die mitgelieferte Karte `dashboard/meditrack-card.js`
 aus dem Repository verwenden:
 
-1. Datei nach `/config/www/meditrack-card.js` kopieren.
+1. Datei nach `/config/www/meditrack-card.js` kopieren (bei Updates der Karte erneut kopieren).
 2. Einstellungen → Dashboards → ⋮ → Ressourcen → «Ressource hinzufügen»:
    URL `/local/meditrack-card.js`, Typ «JavaScript-Modul».
 3. Karte (YAML):

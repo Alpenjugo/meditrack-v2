@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.3
+- Dashboardkarte `dashboard/meditrack-card.js` (Version 1.1): nutzt die seit HA 2026.11
+  gültigen Befehle `supervisor/ingress/*` (wie die HA-Seitenleiste), mit Rückfall für ältere
+  HA-Versionen. Die Karte muss neu nach `/config/www/` kopiert werden.
+- Das Add-on selbst ist unverändert.
+
 ## 1.4.2
 - Übersicht aufgeräumt: Favoriten und «Zuletzt verwendet» erscheinen nur noch im Dialog «Gabe erfassen».
 
